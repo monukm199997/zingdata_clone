@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+python-jose
+passlib[bcrypt]
+psycopg2-binary
+python-dotenv
+psycopg[binary,pool]>=3.1
+celery>=5.3
+redis>=4.5
+sqlalchemy>=1.4
+alembic
+python-dotenv
+sqlparse>=0.5.3
